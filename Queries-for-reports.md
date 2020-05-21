@@ -8,7 +8,7 @@ You can also search for bookings made after/before certain dates by adding a sec
 AND bookings.date >='2019-09-01'
 ```
 
-## Find all ssingle bookings by individual user
+## Find all single bookings by individual user
 
 ```sql
 SELECT 
